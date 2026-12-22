@@ -102,21 +102,10 @@ Engenheiro de Software atuando no desenvolvimento **Back-end e Full Stack**, com
 ### 🌍 Onde me encontrar
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/marcossbbatista" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://medium.com/@marcos.dart" target="_blank">
-    <img src="https://cdn.simpleicons.org/medium/60A5FA" width="38" alt="Medium"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/marcossbbatista" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" width="44" alt="Instagram"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/marcossbbatista" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub"/>
-  </a>
+  <a href="https://www.linkedin.com/in/marcossbbatista" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://medium.com/@marcos.dart" target="_blank"><img src="https://cdn.simpleicons.org/medium/60A5FA" width="38" alt="Medium"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/marcossbbatista" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" width="44" alt="Instagram"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/marcossbbatista" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub"/></a>
 </div>
 
 <br/>
