@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Header Animado -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:1E3A8A,100:2563EB&height=200&section=header&text=Marcos%20Batista&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineer%20%7C%20Back-end%20%26%20Full%20Stack&descAlignY=62&descSize=20&descColor=BFDBFE&animation=fadeIn" width="100%" alt="Marcos Batista Banner" />
+<!-- Header Starfield Animado -->
+<img src="https://raw.githubusercontent.com/marcossbbatista/marcossbbatista/main/starfield.svg" width="100%" alt="Marcos Batista - Software Engineer" />
 
 <!-- Texto Digitado -->
 <a href="https://github.com/marcossbbatista">
