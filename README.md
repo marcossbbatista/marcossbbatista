@@ -10,18 +10,10 @@
 <br/>
 
 <!-- Badges de Contato -->
-<a href="https://www.linkedin.com/in/marcossbbatista" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/marcossbbatista" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=60A5FA" alt="GitHub"/>
-</a>
-<a href="https://medium.com/@marcos.dart" target="_blank">
-  <img src="https://img.shields.io/badge/Medium-0F172A?style=for-the-badge&logo=medium&logoColor=60A5FA" alt="Medium"/>
-</a>
-<a href="https://www.instagram.com/marcossbbatista" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-1E3A8A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
+<a href="https://www.linkedin.com/in/marcossbbatista" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/marcossbbatista" target="_blank"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=60A5FA" alt="GitHub"/></a>
+<a href="https://medium.com/@marcos.dart" target="_blank"><img src="https://img.shields.io/badge/Medium-0F172A?style=for-the-badge&logo=medium&logoColor=60A5FA" alt="Medium"/></a>
+<a href="https://www.instagram.com/marcossbbatista" target="_blank"><img src="https://img.shields.io/badge/Instagram-1E3A8A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
 
@@ -35,14 +27,28 @@ Engenheiro de Software atuando no desenvolvimento **Back-end e Full Stack**, com
 
 #### 🚀 O que faço no dia a dia
 
-| Back-end & Regras de Negócio | Banco de Dados (SQL) |
-| :--- | :--- |
-| Desenvolvimento e manutenção de **APIs**, integrações e regras de negócio. | Modelagem, consultas complexas e otimização de performance em **SQL**. |
-
-| Web & Mobile (Ponta a Ponta) | Produção & Engenharia |
-| :--- | :--- |
-| Construção de interfaces **web e mobile**, mantendo a visão completa do produto. | Evolução contínua de sistemas em produção, com foco em performance e manutenibilidade. |
-
+<table>
+  <tr>
+    <td width="50%">
+      <strong>⚙️ Back-end &amp; Regras de Negócio</strong><br/>
+      Desenvolvimento e manutenção de <strong>APIs</strong>, integrações e regras de negócio.
+    </td>
+    <td width="50%">
+      <strong>🗄️ Banco de Dados (SQL)</strong><br/>
+      Modelagem, consultas complexas e otimização de performance em <strong>SQL</strong>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>💻 Web &amp; Mobile (Ponta a Ponta)</strong><br/>
+      Construção de interfaces <strong>web e mobile</strong>, mantendo a visão completa do produto.
+    </td>
+    <td width="50%">
+      <strong>🛡️ Produção &amp; Engenharia</strong><br/>
+      Evolução contínua de sistemas em produção, com foco em performance e manutenibilidade.
+    </td>
+  </tr>
+</table>
 <br/>
 
 > Minha experiência prévia com **suporte técnico e sustentação de sistemas** me trouxe uma visão prática do impacto do código no usuário final. Acredito que linguagens e frameworks são ferramentas — o foco está sempre em **fundamentos sólidos e boa engenharia**.
