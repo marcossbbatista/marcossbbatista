@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Header Starfield Animado -->
-<img src="https://raw.githubusercontent.com/marcossbbatista/marcossbbatista/main/starfield.svg" width="100%" alt="Marcos Batista - Software Engineer" />
+<img src="./starfield.svg" width="100%" alt="Marcos Batista - Software Engineer" />
 
 <!-- Texto Digitado -->
 <a href="https://github.com/marcossbbatista">
